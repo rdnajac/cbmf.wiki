@@ -1,15 +1,39 @@
-# ☁️ Amazon Web Services :cloud:
+# ☁️ Amazon Web Services 
 
 [Install the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html).
 Optionally, [set up command completion](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-completion.html).
 
-## References
+References:
 
 - [AWS CLI Command Reference](https://docs.aws.amazon.com/cli/latest/index.html)
+- [IAM CLI Command Reference](https://docs.aws.amazon.com/cli/latest/reference/iam/index.html)
 - [EC2 CLI Command Reference](https://docs.aws.amazon.com/cli/latest/reference/ec2/index.html)
 - [S3 CLI Command Reference](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html)
 
+## IAM
+
+Make users, groups, and policies.
+
+### Users
+
+### Groups
+
+### Policies
+
+## EC2
+
+EC2 (Elastic Compute Cloud) instances are virtual servers that you can spin up 
+and down as needed. They are billed by the hour and you can choose from a
+variety of instance [types](https://aws.amazon.com/ec2/instance-types/).
+
+
 ## S3
+
+S3 (Simple Storage Service) is a cloud storage service that allows you to store
+and retrieve files. It is a good place to store large files that you want to
+keep around for a while.
+
+### Rename objects
 
 You can rename objects with Renaming objects with
 [`mv`](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3/mv.html).
@@ -62,7 +86,7 @@ aws s3 sync <source> <destination>
 aws s3 cp s3://bucketname/uri/*.fastq.gz .
 ```
 
-## Other CLI Tools
+## Additional CLI Tools
 
 ### `ssh`
 
