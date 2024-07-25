@@ -1,4 +1,4 @@
-# Amazon Web Services :cloud:
+# ☁️ Amazon Web Services :cloud:
 
 [Install the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html).
 Optionally, [set up command completion](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-completion.html).
