@@ -1,5 +1,7 @@
 # ☁️ Amazon Web Services
 
+## Command Line Interface
+
 [Install the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html).
 Optionally, [set up command completion](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-completion.html).
 
@@ -36,6 +38,28 @@ We have three custom groups:
 | LabUser    | FullAccess to IAM, CloudShell, EC2, S3, and Glacier                    |
 | LabGuest   | AmazonS3ReadOnlyAccess, AmazonGlacierFullAccess, IAMUserChangePassword |
 
+Lab guests are collaborators who need read-only access to S3 and Glacier.
+
+#### Inline Policies
+
+Inline policies are policies that are directly attached to a user or group.
+For example, to use the Serial Console:
+
+```json
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowinstanceBasedSerialConsoleAccess",
+      "Effect": "Allow",
+      "Action": ["ec2-instance-connect:SendSerialConsoleSSHPublicKey"],
+      "Resource": "*"
+    }
+  ]
+}
+```
+
+More about this syntax can be found in the [IAM Policy Syntax](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies.html).
 
 ## EC2
 
@@ -51,14 +75,14 @@ Click on the `Connect`, then `EC2 serial console` tab, and `Connect` again.
 
 > [!NOTE]
 > Make sure the type of instance is supported by the serial console.
-> Look for ones that run on AWS Nitro System. 
+> Look for ones that run on AWS Nitro System.
 
 Once connected, you can interact with the instance as if you were using a terminal.
 
 If a login prompt does not appear, try pressing `Enter`. Use the following credentials:
+
 - username: <your-first-name>
 - password: `password`
-
 
 ## S3
 
@@ -73,7 +97,6 @@ You can rename objects with Renaming objects with
 but this operation is not atomic and it is not possible to view progress.
 
 Instead, `cp` then `rm`.
-
 
 ```sh
 # instead of this
@@ -138,7 +161,7 @@ edit `~/.ssh/config`
 ```sh
 # example ~/.ssh/config
 Host aws
-    Hostname ec2-3-235-0-0.compute-1.amazonaws.com
+    Hostname ec2-1-234-5-6.compute-1.amazonaws.com
     User ubuntu
     IdentityFile ~/.ssh/aws.pem
 ```
@@ -192,5 +215,5 @@ Copy current vim buffer to remote server
 :!scp % aws:~/path/to/remote/file
 ```
 
-Inide vim, you can use the `:Explore` command to browse the remote server.
+Inside vim, you can use the `:Explore` command to browse the remote server.
 Read more about it with `:h netrw` from inside vim.
