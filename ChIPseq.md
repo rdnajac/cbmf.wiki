@@ -1,5 +1,3 @@
-I apologize for the oversight. I'll add more detailed descriptions and tables for the tools. Here's an improved version of ChIPseq.md:
-
 # ChIP-seq Analysis
 
 ## Overview
