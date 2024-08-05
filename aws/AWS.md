@@ -2,6 +2,12 @@
 
 ## Command Line Interface
 
+The AWS CLI (Command Line Interface) is a tool that allows you to interact with
+AWS services from the command line. Fresh Ubuntu instances require installation:
+
+````sh
+
+
 [Install the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html).
 Optionally, [set up command completion](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-completion.html).
 
@@ -57,7 +63,7 @@ For example, to use the Serial Console:
     }
   ]
 }
-```
+````
 
 More about this syntax can be found in the [IAM Policy Syntax](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies.html).
 
@@ -83,6 +89,14 @@ If a login prompt does not appear, try pressing `Enter`. Use the following crede
 
 - username: <your-first-name>
 - password: `password`
+
+#### Download file from S3
+
+heres an example:
+
+```sh
+aws s3 cp s3://bucketname/uri/file.txt .
+```
 
 ## S3
 
@@ -217,3 +231,7 @@ Copy current vim buffer to remote server
 
 Inside vim, you can use the `:Explore` command to browse the remote server.
 Read more about it with `:h netrw` from inside vim.
+
+## TODO
+
+How to make copy/paste easier?

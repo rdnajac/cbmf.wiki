@@ -3,12 +3,12 @@
 [samtools](http://www.htslib.org/doc/samtools.html) is a suite of programs
 for interacting with high-throughput sequencing data that include:
 
-- [Samtools](https:/github.com/samtools/samtools):
+- [Samtools](https://github.com/samtools/samtools):
   Reading/writing/editing/indexing/viewing SAM/BAM/CRAM format
-- [BCFtools](https:/github.com/samtools/bcftools):
+- [BCFtools](https://github.com/samtools/bcftools):
   Reading/writing BCF2/VCF/gVCF files and calling/filtering/summarising SNP
   and short indel sequence variants
-- [HTSlib](https:/github.com/samtools/):
+- [HTSlib](https://github.com/samtools/):
   A C library for reading/writing high-throughput sequencing data
 
 ## Quick links to the documentation
