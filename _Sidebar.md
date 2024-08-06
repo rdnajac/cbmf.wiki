@@ -2,10 +2,7 @@
 
 ## Workflows
 * [Genomes](Genomes)
-* [ChIP-seq](ChIPseq)
-* [RNA-seq](RNAseq)
 * [Quality Control](QC)
-* [Alignment](Align)
 * [Illumina](Illumina)
 
 ## Software
