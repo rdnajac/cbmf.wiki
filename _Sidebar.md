@@ -10,7 +10,7 @@
 - [Glacier](AWS_GLACIER)
 
 ### 🧮 R
-[R](R)
+- [R](R)
 - [RStudio](R_RStudio)
 - [RStudio Server](R_RStudio_Server)
 
