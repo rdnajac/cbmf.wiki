@@ -12,10 +12,11 @@ be installing and connecting to RStudio Server on an AWS EC2 instance.
 
 ## Installation
 
-Run this command to download and run code from a script on GitHub:
+If you have a fresh EC2 instance, you can install RStudio Server by running this installation script
+as the `root` user (with `sudo` privileges):
 
-```bash
-bash <(curl -L https://raw.githubusercontent.com/rdnajac/cbmf/main/scripts/helpers/install_RStudioServer)
+```sh
+sudo bash <(curl -L https://raw.githubusercontent.com/rdnajac/cbmf/main/scripts/install_RStudioServer)
 ```
 
 The `<(curl -L URL)` syntax is a bash process substitution creates a
@@ -24,39 +25,12 @@ temporary file descriptor that can be used as an input for commands.
 `raw.githubusercontent.com` is a service that serves raw files directly from GitHub,
 so we get just the plain text file of the installation commands.
 
-## Prerequisites
+### Installing locally
 
-In order to access RStudio Server, you'll need to know the public IP address of your
-EC2 instance. You can find this in the AWS console under the `Description` tab of the
-instance (or under `Connect` if you're using the new console).
-
-### AWS EC2 Instance
-
-Make sure the security group for your EC2 instance allows inbound traffic on port 8787.
-
-If there is an ssh key associated with the instance, make sure you have a copy of the
-private key with permissions set to `400`:
+You can send ssh commands to the EC2 instance from your local terminal:
 
 ```sh
-chmod 600 /path/to/private-key.pem
+ssh -i /path/to/private-key.pem ubuntu@ip-address 'bash -s' < /path/to/install_RStudioServer
 ```
 
-### RStudio Server login
 
-RStudio Server login is the same login as the underlying Linux system.
-The default username `ubuntu` is preconfigured with an empty password, so
-we can't use that to login to RStudio Server.
-
-To create a new user, run this command in the EC2 instance terminal:
-
-```sh
-sudo adduser wuser
-```
-
-Follow the prompts to set a password and other (optional) user information. If all
-goes well, a new home directory will be created for the user under `/home/newuser`.
-This is also where the user's RStudio Server files will be stored.
-
-```sh
-
-```

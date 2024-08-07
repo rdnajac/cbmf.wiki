@@ -58,26 +58,6 @@ as per this [post](https://www.biostars.org/p/266897/).
 sudo alien -i bcl2fastq2-v2.20.0.422-Linux-x86_64.rpm
 ```
 
-The following command is the default `bcl2fastq` command for demultiplexing
-on the Nextseq, but with the `--no-lane-splitting` option added to combine
-the reads from all four lanes into a single FASTQ file:
-
-```sh
-bcl2fastq --no-lane-splitting \
-    --ignore-missing-bcls \
-    --ignore-missing-filter \
-    --ignore-missing-positions \
-    --ignore-missing-controls \
-    --auto-set-to-zero-barcode-mismatches \
-    --find-adapters-with-sliding-window \
-    --adapter-stringency 0.9 \
-    --mask-short-adapter-reads 35 \
-    --minimum-trimmed-read-length 35 \
-    -R "$run_folder" \
-    -o "$output_folder" \
-    --sample-sheet "$sample_sheet" \
-```
-
 > [!WARNING]
 > As of 2024-08-05, `bcl2fastq` is no longer supported; use `bclconvert` instead.\
 > You can install `bclconvert` using the same methods as described above.

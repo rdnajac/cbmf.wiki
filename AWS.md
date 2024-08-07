@@ -1,19 +1,11 @@
-# ☁️ Amazon Web Services
+# Amazon Web Services
 
-Links to docs:
-
-- [AWS S3](./AWS_S3.md)
-- [AWS EC2](./AWS_EC2.md)
-- [AWS IAM](./AWS_IAM.md)
-- [AWS Glacier](./AWS_GLACIER.md)
-
-
-References:
-
-- [AWS CLI Command Reference](https://docs.aws.amazon.com/cli/latest/index.html)
-- [IAM CLI Command Reference](https://docs.aws.amazon.com/cli/latest/reference/iam/index.html)
-- [EC2 CLI Command Reference](https://docs.aws.amazon.com/cli/latest/reference/ec2/index.html)
-- [S3 CLI Command Reference](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html)
+| wiki | refernce |
+| ---- | -------- |
+| [AWS S3](AWS_S3) | [AWS S3 CLI](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html) |
+| [AWS EC2](AWS_EC2) | [AWS EC2 CLI](https://docs.aws.amazon.com/cli/latest/reference/ec2/index.html) |
+| [AWS IAM](AWS_IAM) | [AWS IAM CLI](https://docs.aws.amazon.com/cli/latest/reference/iam/index.html) |
+| [AWS Glacier](AWS_GLACIER) | [AWS Glacier CLI](https://docs.aws.amazon.com/cli/latest/reference/glacier/index.html) |
 
 ## Command Line Interface
 
@@ -46,7 +38,7 @@ complete -C '/usr/local/bin/aws_completer' aws
 aws configure
 ```
 
-## Additional CLI Tools
+## Other CLI Tools
 
 ### `ssh`
 

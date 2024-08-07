@@ -4,6 +4,15 @@ EC2 (Elastic Compute Cloud) instances are virtual servers that you can spin up
 and down as needed. They are billed by the hour and you can choose from a
 variety of instance [types](https://aws.amazon.com/ec2/instance-types/).
 
+## `ssh`
+
+If there is an ssh key associated with the instance, make sure you have a copy of the
+private key with permissions set to `400`:
+
+```sh
+chmod 400 /path/to/private-key.pem
+```
+
 ## Connect to EC2 instance through serial console
 
 Go to the [EC2 Console](https://us-east-1.console.aws.amazon.com/ec2/home?region=us-east-1#Instances:instanceState=running)
