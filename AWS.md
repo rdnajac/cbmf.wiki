@@ -1,16 +1,16 @@
 # Amazon Web Services
 
-| wiki | refernce |
-| ---- | -------- |
-| [AWS S3](AWS_S3) | [AWS S3 CLI](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html) |
-| [AWS EC2](AWS_EC2) | [AWS EC2 CLI](https://docs.aws.amazon.com/cli/latest/reference/ec2/index.html) |
-| [AWS IAM](AWS_IAM) | [AWS IAM CLI](https://docs.aws.amazon.com/cli/latest/reference/iam/index.html) |
+| wiki                       | refernce                                                                               |
+| -------------------------- | -------------------------------------------------------------------------------------- |
+| [AWS S3](AWS_S3)           | [AWS S3 CLI](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html)           |
+| [AWS EC2](AWS_EC2)         | [AWS EC2 CLI](https://docs.aws.amazon.com/cli/latest/reference/ec2/index.html)         |
+| [AWS IAM](AWS_IAM)         | [AWS IAM CLI](https://docs.aws.amazon.com/cli/latest/reference/iam/index.html)         |
 | [AWS Glacier](AWS_GLACIER) | [AWS Glacier CLI](https://docs.aws.amazon.com/cli/latest/reference/glacier/index.html) |
 
 ## Command Line Interface
 
 The AWS CLI (Command Line Interface) is a tool that allows you to interact with
-AWS services from the command line. Fresh Ubuntu instances require 
+AWS services from the command line. Fresh Ubuntu instances require
 [installation](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html):
 
 ```sh
@@ -18,7 +18,7 @@ AWS services from the command line. Fresh Ubuntu instances require
 #
 ## Install AWS CLI v2
 curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
-unzip awscliv2.zip 
+unzip awscliv2.zip
 sudo ./aws/install
 
 # cleanup

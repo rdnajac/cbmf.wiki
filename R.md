@@ -32,5 +32,3 @@ You can send ssh commands to the EC2 instance from your local terminal:
 ```sh
 ssh -i /path/to/private-key.pem ubuntu@ip-address 'bash -s' < /path/to/install_RStudioServer
 ```
-
-

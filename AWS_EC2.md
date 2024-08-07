@@ -38,7 +38,7 @@ To set a password for the `ubuntu` user, run:
 sudo passwd ubuntu
 ```
 
-From within a running instance that you have console (`ssh`)  access to.
+From within a running instance that you have console (`ssh`) access to.
 
 ## Glacier storage
 

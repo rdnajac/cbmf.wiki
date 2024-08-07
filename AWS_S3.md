@@ -6,7 +6,7 @@ and retrieve files.
 ## Upload/Download files to/from S3
 
 > The s3 [sync](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3/sync.html)
-> command synchronizes the contents of a bucket and a directory, 
+> command synchronizes the contents of a bucket and a directory,
 > or the contents of two buckets. Typically, s3 sync copies missing or outdated
 > files or objects between the source and target.
 

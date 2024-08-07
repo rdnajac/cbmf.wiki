@@ -3,6 +3,7 @@
 Efficient Bioinformatics Workflows for High-Throughput Sequence Analysis
 
 ## Abstract
+
 The rapid growth of next-generation sequencing technologies has generated an unprecedented
 volume of biological data, posing significant challenges for bioinformatics analysis. Traditional
 scripting approaches often lack reproducibility and can be complex for users without extensive

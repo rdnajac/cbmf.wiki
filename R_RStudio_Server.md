@@ -8,7 +8,8 @@ be Installing and connecting to RStudio Server on an AWS EC2 instance.
 
 Refer to the [RStudio Server installation](https://posit.co/download/rstudio-server/) page.
 
-## Connection 
+## Connection
+
 To connect to a running RStudio Server, you'll need to know the public IP address of your
 EC2 instance. You can find this in the AWS console under the `Description` tab of the
 instance (or under `Connect` if you're using the new console).
@@ -39,4 +40,3 @@ sudo adduser newuser
 Follow the prompts to set a password and other (optional) user information. If all
 goes well, a new home directory will be created for the user under `/home/newuser`.
 This is also where the user's RStudio Server files will be stored.
-
