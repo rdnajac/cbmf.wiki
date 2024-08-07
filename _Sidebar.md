@@ -1,5 +1,11 @@
 # [Home](Home)
 
+## [AWS](AWS)
+* [EC2](AWS_EC2)
+* [IAM](AWS_IAM)
+* [S3](AWS_S3)
+* [Glacier](AWS_GLACIER)
+
 ## Workflows
 * [Genomes](Genomes)
 * [Quality Control](QC)
@@ -16,6 +22,5 @@
 * [bash](bash)
 
 ## Extra
-* [AWS](aws/AWS)
 * [Cookbook](Cookbook)
 * [Database](Database)
