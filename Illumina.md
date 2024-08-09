@@ -1,5 +1,24 @@
 # Illumina
 
+If you used a core facility, Azenta, or another commercial service for
+sequencing, they will send link to directly download the de-multiplexed
+FASTQ files, usually with corresponding md5 checksums.
+
+For instructions on how to download data from Azenta's sFTP server,
+click [here](https://3478602.fs1.hubspotusercontent-na1.net/hubfs/3478602/13012-M%26G%200222%20sFTP%20Guide-3.pdf).
+
+> [!NOTE]
+> sFTP (Secure File Transfer Protocol) provides an encrypted channel for data transfer.\
+> The md5 checksum is a unique character sequence that is computed from the
+> contents of a file and changes if the file is modified.
+> Read the original [RFC 1321](https://www.ietf.org/rfc/rfc1321.txt).
+
+Otherwise, consult the [documentation](https://developer.basespace.illumina.com/docs)
+for the appropriate Illumina sequencer:
+
+- [MiSeq](https://support.illumina.com/sequencing/sequencing_instruments/miseq/documentation.html)
+- [NextSeq500](https://support.illumina.com/sequencing/sequencing_instruments/nextseq-550/documentation.html)
+
 ## BaseSpace and the `bs` command-line interface
 
 The browser-based interface is useful for small-scale projects, but the
@@ -12,15 +31,30 @@ Install on macOS using Homebrew:
 brew tap basespace/basespace && brew install bs-cli
 ```
 
+otherwise, download the latest version from Illumina:
+
+```sh
+install_directory="${HOME}/.local/bin}"
+basespace_executable="$install_directory/bs"
+wget "https://launch.basespace.illumina.com/CLI/latest/amd64-linux/bs" -O "$basespace_executable"
+chmod +x "$basespace_executable"
+# add to PATH
+# echo "export PATH=$install_directory:$PATH" >> ~/.bashrc
+# or add an alias
+# echo "alias bs=$basespace_executable" >> ~/.bashrc
+```
+
 After installation, authenticate with your BaseSpace credentials:
 
 ```sh
 bs authenticate
+#
 ```
 
-Finally, run 'bs whoami' to verify that you are authenticated:
+Follow link and login with illumina credentials,
+then run 'bs whoami' to verify that you are authenticated:
 
-```text
+```console
 +----------------+----------------------------------------------------+
 | Name           | Ryan Najac                                         |
 | Id             | ########                                           |

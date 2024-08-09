@@ -2,6 +2,44 @@
 
 Linux stuff I keep forgetting and having to look up.
 
+## users
+
+### `passwd`
+
+By default, ubuntu instances do not have a password set for the `ubuntu` user.
+You can read about why here: [Why does the default Ubuntu account have a blank password?](https://askubuntu.com/questions/101367/why-does-the-default-ubuntu-account-have-a-blank-password)
+
+To set a password for the `ubuntu` user, run:
+
+```sh
+sudo passwd ubuntu
+```
+
+From within a running instance that you have console (`ssh`) access to.
+
+### add a user sudoers
+
+```sh
+sudo adduser username sudo
+```
+
+### no-password sudo
+
+Open the sudoers file as root and uncomment these lines
+
+```sudoers
+# Members of the admin group may gain root privileges
+%admin ALL=(ALL) ALL
+
+# Allow members of group sudo to execute any command
+%sudo   ALL=(ALL:ALL) ALL
+```
+
+```sh
+sudo visudo
+# username ALL=(ALL) NOPASSWD: ALL
+```
+
 ## Update and upgrade everything on Ubuntu
 
 ```sh
