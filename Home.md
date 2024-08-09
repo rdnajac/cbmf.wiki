@@ -17,9 +17,6 @@ and manageable for the broader research community.
 
 ## Documentation
 
-> "Don't document the program; program the document."\
-> — the internet
-
 The markdown (`.md`) files in this repository and its wiki are written using
 [GitHub Flavored Markdown \(GFM\)](https://github.github.com/gfm/),
 a superset of the original [Markdown](https://daringfireball.net/projects/markdown/syntax),
@@ -27,15 +24,6 @@ a lightweight markup language with plain text formatting syntax.
 
 > [!TIP]
 > GFM gives us additional features like tables, footnotes, and alerts like this.
-
-To write and maintain these documents, I use the following:
-
-| Tool                                          | Description                      | Example                              |
-| --------------------------------------------- | -------------------------------- | ------------------------------------ |
-| [Vim](https://www.vim.org/)                   | text editor                      | `vim README.md`                      |
-| [Prettier](https://prettier.io/)              | formats certain text-based files | `prettier --write **/*.md **/*.html` |
-| [cspell](https://cspell.org/)                 | spell checks text files          | `npx cspell **/*.md`                 |
-| [GitHub Copilot](https://copilot.github.com/) | AI-powered code completion       | `# TODO: the rest of the owl`        |
 
 ## Extra
 
@@ -47,6 +35,7 @@ Stuff that doesn't fit anywhere else but remains relevant.
 - [Write a Good Technical Report](https://ieeexplore.ieee.org/document/6448763)
 - [Code Documentation](https://ieeexplore.ieee.org/abstract/document/5484109)
 - [Semantic line breaks](https://sembr.org/)
+- [Semantic Versioning](https://semver.org/)
 
 > [!Tip]
 > Read [instructions to authors](https://academic.oup.com/bioinformatics/pages/instructions_for_authors),
@@ -65,4 +54,3 @@ International Society for Computational Biology ([ISCB](https://www.iscb.org/).
 > rights are reserved. Please find more details on our
 > [Open Access page](https://academic.oup.com/bioinformatics/pages/open-access).
 
-<!-- Thank you to my labmates in the Palomero Lab for their guidance and advice. -->
