@@ -56,4 +56,3 @@ will be prefixed with the name of the environment in parentheses:
 ```console
 (RNAseq) ubuntu@ip-172-31-70-15:~/micromamba/envs$
 ```
-
