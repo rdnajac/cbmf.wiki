@@ -14,7 +14,7 @@ This document describes two pipelines for RNA-seq analysis:
 
 [`featureCounts`](https://subread.sourceforge.net/featureCounts.html)
 is a program for counting reads mapped to genomic features, such as genes, exons,
-and promoters.[^1] It is part of the [Subread](https://subread.sourceforge.net) 
+and promoters. It is part of the [Subread](https://subread.sourceforge.net) 
 package and can be used for RNA-seq as well as DNA-seq analysis.
 
 > featureCounts takes as input SAM/BAM files and an annotation file including 
@@ -68,7 +68,7 @@ binomial distribution.
 
 ## Tuxedo Suite
 
-The Tuxedo Suite is a collection of tools for transcript-level expression analysis of RNA-seq experiments.[^2]
+The Tuxedo Suite is a collection of tools for transcript-level expression analysis of RNA-seq experiments.
 
 1. Align reads to the reference genome and sort to BAM format (HISAT2)
 2. Assemble transcripts (StringTie)
@@ -76,11 +76,11 @@ The Tuxedo Suite is a collection of tools for transcript-level expression analys
 4. Perform differential expression analysis
 5. Visualize results
 
-| Tool          | Description                                    | Manual                                                                      | Source                                             |
-| ------------- | ---------------------------------------------- | --------------------------------------------------------------------------- | -------------------------------------------------- |
-| HISAT2[^3]    | Align reads to reference genome                | [manual](https://daehwankimlab.github.io/hisat2/manual/)                    | [source](https://github.com/DaehwanKimLab/hisat2)  |
-| StringTie[^4] | Assemble RNA-Seq alignments into transcripts   | [manual](https://ccb.jhu.edu/software/stringtie/index.shtml)                | [source](https://github.com/gpertea/stringtie)     |
-| Ballgown[^5]  | Isoform-level differential expression analysis | [manual](https://bioconductor.org/packages/release/bioc/html/ballgown.html) | [source](https://github.com/alyssafrazee/ballgown) |
+| Tool      | Description                                    | Manual                                                                      | Source                                             |
+| --------- | ---------------------------------------------- | --------------------------------------------------------------------------- | -------------------------------------------------- |
+| HISAT2    | Align reads to reference genome                | [manual](https://daehwankimlab.github.io/hisat2/manual/)                    | [source](https://github.com/DaehwanKimLab/hisat2)  |
+| StringTie | Assemble RNA-Seq alignments into transcripts   | [manual](https://ccb.jhu.edu/software/stringtie/index.shtml)                | [source](https://github.com/gpertea/stringtie)     |
+| Ballgown  | Isoform-level differential expression analysis | [manual](https://bioconductor.org/packages/release/bioc/html/ballgown.html) | [source](https://github.com/alyssafrazee/ballgown) |
 
 > [!TIP]
 > StringTie comes packaged with `gffcompare` for comparing and evaluating the
@@ -97,8 +97,8 @@ Using Ballgown:
 
 ## References
 
-[^1]: Liao Y, Smyth GK, Shi W. featureCounts: an efficient general purpose program for assigning sequence reads to genomic features. Bioinformatics. 2014;30(7):923-30. [PMID: 24227677](https://pubmed.ncbi.nlm.nih.gov/24227677/)
-[^2]: Pertea, M., Kim, D., Pertea, G. M., Leek, J. T., & Salzberg, S. L. (2016). Transcript-level expression analysis of RNA-seq experiments with HISAT, StringTie and Ballgown. Nature Protocols, 11(9), 1650–1667. [PMID: 27560171](https://pubmed.ncbi.nlm.nih.gov/27560171/)
-[^3]: Kim D, Langmead B, Salzberg SL. HISAT: a fast spliced aligner with low memory requirements. Nat Methods. 2015;12(4):357-360. [PMID: 25751142](https://pubmed.ncbi.nlm.nih.gov/25751142/)
-[^4]: Pertea M, Pertea GM, Antonescu CM, Chang TC, Mendell JT, Salzberg SL. StringTie enables improved reconstruction of a transcriptome from RNA-seq reads. Nat Biotechnol. 2015;33(3):290-295. [PMID: 25690850](https://pubmed.ncbi.nlm.nih.gov/25690850/)
-[^5]: Frazee AC, Pertea G, Jaffe AE, Langmead B, Salzberg SL, Leek JT. Ballgown bridges the gap between transcriptome assembly and expression analysis. Nat Biotechnol. 2015;33(3):243-246. [PMID: 25748911](https://pubmed.ncbi.nlm.nih.gov/25748911/)
+- Liao Y, Smyth GK, Shi W. featureCounts: an efficient general purpose program for assigning sequence reads to genomic features. Bioinformatics. 2014;30(7):923-30. [PMID: 24227677](https://pubmed.ncbi.nlm.nih.gov/24227677/)
+- Pertea, M., Kim, D., Pertea, G. M., Leek, J. T., & Salzberg, S. L. (2016). Transcript-level expression analysis of RNA-seq experiments with HISAT, StringTie and Ballgown. Nature Protocols, 11(9), 1650–1667. [PMID: 27560171](https://pubmed.ncbi.nlm.nih.gov/27560171/)
+- Kim D, Langmead B, Salzberg SL. HISAT: a fast spliced aligner with low memory requirements. Nat Methods. 2015;12(4):357-360. [PMID: 25751142](https://pubmed.ncbi.nlm.nih.gov/25751142/)
+- Pertea M, Pertea GM, Antonescu CM, Chang TC, Mendell JT, Salzberg SL. StringTie enables improved reconstruction of a transcriptome from RNA-seq reads. Nat Biotechnol. 2015;33(3):290-295. [PMID: 25690850](https://pubmed.ncbi.nlm.nih.gov/25690850/)
+- Frazee AC, Pertea G, Jaffe AE, Langmead B, Salzberg SL, Leek JT. Ballgown bridges the gap between transcriptome assembly and expression analysis. Nat Biotechnol. 2015;33(3):243-246. [PMID: 25748911](https://pubmed.ncbi.nlm.nih.gov/25748911/)
