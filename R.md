@@ -74,3 +74,72 @@ install.packages("remotes")
 require(remotes)
 install_version("Seurat", version = "4.4.1")
 ```
+
+## renv
+
+renv is a package management tool for R that creates project-specific library paths, ensuring reproducibility across different environments.
+
+### Installation
+
+Install renv from CRAN:
+
+```r
+install.packages("renv")
+```
+
+### Usage
+
+1. Initialize renv in your project:
+
+   ```r
+   renv::init()
+   ```
+
+   This creates a project-specific library and a lockfile (`renv.lock`).
+
+2. Install packages as usual. renv will track them in the project library:
+
+   ```r
+   install.packages("dplyr")
+   ```
+
+3. Snapshot your project's state:
+
+   ```r
+   renv::snapshot()
+   ```
+
+   This updates the lockfile with current package versions.
+
+4. To restore your project's state on another machine:
+
+   ```r
+   renv::restore()
+   ```
+
+### Best Practices
+
+- Commit `renv.lock` to version control.
+- Use `renv::status()` to check for any unsaved changes in your project's package list.
+- Regularly update your snapshot with `renv::snapshot()`.
+
+### renv in RStudio
+
+- RStudio detects renv usage and provides visual cues in the "Packages" pane.
+- Use the "renv" menu in RStudio for quick access to common renv functions.
+
+### sessionInfo() in RStudio
+
+- Run sessionInfo() in the console or include it in your R scripts/RMarkdown documents.
+- Copy the output easily using RStudio's console features.
+
+### Troubleshooting
+
+1. If renv::restore() fails:
+
+   - Check for package conflicts.
+   - Ensure you have necessary system libraries installed.
+
+2. If sessionInfo() shows unexpected packages:
+   - Check your .Rprofile for auto-loaded packages.
+   - Verify you're using the correct project environment.

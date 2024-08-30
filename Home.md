@@ -14,5 +14,3 @@ the scripts ensure reproducibility, minimize human error, and promote consistent
 This suite offers a scalable and reliable solution for comprehensive bioinformatics analysis,
 representing an important advancement in making high-throughput sequencing data more accessible
 and manageable for the broader research community.
-
-

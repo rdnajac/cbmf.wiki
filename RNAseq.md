@@ -8,19 +8,19 @@ and identify novel transcripts.
 This document describes two pipelines for RNA-seq analysis:
 
 - Using `featureCounts` and then analyzing with DESeq2 in R
-- Using the Tuxedo Suite (HISAT2, StringTie, Ballgown) 
+- Using the Tuxedo Suite (HISAT2, StringTie, Ballgown)
 
 ## `featureCounts`
 
 [`featureCounts`](https://subread.sourceforge.net/featureCounts.html)
 is a program for counting reads mapped to genomic features, such as genes, exons,
-and promoters. It is part of the [Subread](https://subread.sourceforge.net) 
+and promoters. It is part of the [Subread](https://subread.sourceforge.net)
 package and can be used for RNA-seq as well as DNA-seq analysis.
 
-> featureCounts takes as input SAM/BAM files and an annotation file including 
-> chromosomal coordinates of features. It outputs numbers of reads assigned to features 
-> (or meta-features). It also outputs stat info for the overall summrization results, 
-> including number of successfully assigned reads and number of reads that failed to be 
+> featureCounts takes as input SAM/BAM files and an annotation file including
+> chromosomal coordinates of features. It outputs numbers of reads assigned to features
+> (or meta-features). It also outputs stat info for the overall summrization results,
+> including number of successfully assigned reads and number of reads that failed to be
 > assigned due to various reasons (these reasons are included in the stat info).
 
 Use FeatureCounts to count the number of reads that map to each gene in a GTF

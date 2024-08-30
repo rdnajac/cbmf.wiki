@@ -16,8 +16,7 @@ Fresh Ubuntu instances require [installation](https://docs.aws.amazon.com/cli/la
 #
 ## Install AWS CLI v2
 curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
-unzip awscliv2.zip
-sudo ./aws/install
+unzip awscliv2.zip && sudo ./aws/install
 
 # cleanup
 rm -rf awscliv2.zip ./aws
@@ -155,6 +154,19 @@ aws s3 sync <source> <destination>
 # copy all files of a certain type to local
 aws s3 cp s3://bucketname/uri/*.fastq.gz .
 ```
+
+## Extra
+
+### Mount S3 bucket as a filesystem
+
+Installation:
+
+```sh
+wget https://s3.amazonaws.com/mountpoint-s3-release/latest/x86_64/mount-s3.deb
+sudo apt-get install ./mount-s3.deb -y && rm mount-s3.deb
+```
+
+To mount
 
 ## Other CLI Tools
 
